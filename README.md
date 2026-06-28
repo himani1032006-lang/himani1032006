@@ -54,15 +54,7 @@ Computer Science Student • Aspiring AI Engineer • Building One Project at a 
 
 ---
 
-## 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=himani1032006&show_icons=true&theme=tokyonight)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=himani1032006&theme=tokyonight)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=himani1032006&layout=compact&theme=tokyonight)
-
----
 
 ## 🎯 2026 Goals
 
